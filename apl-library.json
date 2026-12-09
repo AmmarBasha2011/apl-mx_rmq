@@ -1,20 +1,20 @@
 {
-  "name": "mx_rmq",
-  "package": "mx-rmq",
-  "version": "1.0.0",
-  "title": "مكتبة mx_rmq — مكتبة mx_rmq للغة APL للغة APL",
-  "description": "مكتبة mx_rmq للغة APL. كلمات عربية للغة APL تلف حزمة mx_rmq.",
-  "entry": "mx_rmq_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mx-rmq"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mx_rmq"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mx_rmq"
+ "name": "mx_rmq",
+ "package": "mx-rmq",
+ "version": "1.0.0",
+ "title": "مكتبة mx_rmq للغة APL",
+ "description": "مكتبة mx_rmq للغة APL. كلمات عربية للغة APL تلف حزمة mx_rmq.",
+ "entry": "mx_rmq_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mx-rmq"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mx_rmq"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mx_rmq"
 }
